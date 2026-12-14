@@ -222,7 +222,7 @@ Artist/Album/track.flac</code><p class="sub" style="margin:12px 0 0">Keep the sa
 <dialog id="modal"><div class="dialog-inner" id="modalContent"></div></dialog>
 <div id="toast" class="toast hidden" popover="manual" role="status" aria-live="polite"></div>
 <script type="module">
-import { readMetadataAndPictures, applyTags, applyPictures } from "./taglib/simple.browser.js";
+import { readMetadata as readTagMetadata, readPictures, applyTags, applyPictures } from "./taglib/simple.browser.js";
 (()=>{
 const $=id=>document.getElementById(id);
 const DIAG_KEY="nocturne_diagnostics_v1",DIAG_LIMIT=300;
@@ -659,13 +659,17 @@ function cleanMetadataValue(value){
 }
 async function readMetadata(file){
  try{
-  const full=await readMetadataAndPictures(file);
+  const full=await readTagMetadata(file);
   const tags=full?.tags||{};
-  const pictures=full?.pictures||[];
-  if(full?.pictureReadError)diagLog("warning","artwork_read_failed",{file:file.name,message:full.pictureReadError});
+  const properties=full?.properties||{};
+  let pictures=[];
+  try{
+   pictures=await readPictures(file)||[];
+  }catch(pictureError){
+   diagLog("warning","artwork_read_failed",{file:file?.name||"unknown",message:String(pictureError?.stack||pictureError)});
+  }
   const cover=pictures.find(p=>p.type==="FrontCover")||pictures[0];
   const rawDate=firstTag(tags.date)||String(firstTag(tags.year)||"");
-  const properties=full?.properties||{};
   return{
    title:firstTag(tags.title),artist:firstTag(tags.artist)||firstTag(tags.albumArtist)||"",
    album:firstTag(tags.album),genre:firstTag(tags.genre),trackNo:String(firstTag(tags.trackNumber)||firstTag(tags.track)||""),
