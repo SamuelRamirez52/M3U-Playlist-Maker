@@ -13,13 +13,13 @@
   <img src="https://img.shields.io/badge/status-Validated-8B6B9E?style=for-the-badge" alt="Validated">
 </p>
 
-Nocturne keeps evolving with its library, playlist tools and everyday workflow. This page records what changed from one version to the next, including fixes, new features and the occasional experiment.
+This file lists changes to Nocturne M3U Manager by version, including new features, fixes and test builds.
 
-The newest release is at the top. Older test builds are kept for reference, and all release notes live in this one file.
+The latest release appears first. Earlier release notes are kept below for reference.
 
 ---
 
-## Latest release · 2.3.4
+## Version 2.3.4
 
 The current release focuses on dependable playlist matching and sorting, along with a refreshed set of project documentation.
 
