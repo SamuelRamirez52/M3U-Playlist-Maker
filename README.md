@@ -1,6 +1,6 @@
 <h1 align="center">☾ Nocturne M3U Manager</h1>
 
-<p align="center"><strong>Your music library, arranged your way.</strong></p>
+<p align="center"><strong>Music library and M3U playlist manager</strong></p>
 
 <p align="center">
   <a href="https://samuelramirez52.github.io/M3U-Playlist-Maker/"><img src="https://img.shields.io/badge/OPEN%20WEB%20APP-Launch%20Nocturne-8B6B9E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Nocturne"></a>
@@ -11,18 +11,15 @@
 <p align="center">
   <img src="https://img.shields.io/badge/version-2.3.4-6D597A?style=for-the-badge" alt="Version 2.3.4">
   <img src="https://img.shields.io/badge/platform-Web-333333?style=for-the-badge" alt="Web app">
-  <img src="https://img.shields.io/badge/your%20files-Stay%20local-8B6B9E?style=for-the-badge" alt="Local processing">
 </p>
-
-<p align="center">A quieter, more organized place for the music you already own.</p>
 
 ---
 
-## Welcome to Nocturne
+## Overview
 
-Nocturne is a music library and M3U playlist manager that runs in your browser. Point it to your music folder and it will bring your tracks, albums, artists, artwork and playlists together in one place.
+Nocturne is a browser-based music library and M3U playlist manager. Select a music folder to browse tracks, albums, artists, genres, artwork and playlists in one place.
 
-You can sort your collection, tidy up playlists, look into missing metadata and export M3U files for your music player. Nocturne is made to work with your local collection: selecting a folder does not upload your music to a server.
+The app can sort library entries, import and export M3U playlists, review unmatched entries, inspect metadata and edit tags. Selecting a folder does not upload its contents to a server.
 
 ## What you can do
 
@@ -53,13 +50,13 @@ Nocturne uses TagLib-Wasm 2.5.0 to read tags and embedded artwork from supported
 
 Depending on your browser, you may need to choose the folder again after reopening the page. Browsers limit how websites can keep access to folders on your device, so this is normal.
 
-## Your files and privacy
+## Local data and privacy
 
-Nocturne works with the files and folders you select in your browser. It does not automatically send your music, artwork or playlists to a remote server.
+Nocturne reads the files and folders you select through your browser. Music files, artwork and playlists are not automatically uploaded to a remote server.
 
 Some app information—such as playlists, history, favorites, collections, preferences and the metadata/artwork cache—is kept in your browser's local storage. Clearing browser site data may remove that information. The cache can also be cleared separately without deleting your playlists or original audio files.
 
-A couple of things worth knowing:
+Additional details:
 
 - Metadata edits are exported as new copies; original audio files are not overwritten.
 - Removing a track from the Nocturne library does not delete the file from your device.
@@ -83,6 +80,5 @@ Nocturne brings together HTML, CSS and JavaScript modules, TagLib-Wasm 2.5.0, In
 </p>
 
 <p align="center">
-  <strong>☾ Nocturne M3U Manager</strong><br>
-  <sub>Made for the joy of keeping your music close.</sub>
+  <strong>☾ Nocturne M3U Manager</strong>
 </p>
