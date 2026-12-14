@@ -1,75 +1,94 @@
-# ☾ Nocturne M3U Manager
+<h1 align="center">☾ Nocturne M3U Manager</h1>
 
-**A local music library and M3U playlist manager.**
+<p align="center"><strong>A LOCAL MUSIC LIBRARY EXPERIENCE</strong></p>
 
-Nocturne is a browser-based tool for browsing a local music collection, inspecting metadata and artwork, and creating or maintaining M3U playlists. Music files are selected and processed locally in the browser; Nocturne does not upload a music library to a server.
+<p align="center">
+  <a href="https://samuelramirez52.github.io/M3U-Playlist-Maker/"><img src="https://img.shields.io/badge/OPEN%20WEB%20APP-Nocturne-8B6B9E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Nocturne Web App"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/CHANGELOG-Version%20History-6D597A?style=for-the-badge" alt="Changelog"></a>
+  <a href="https://t.me/SamuelRamirez52"><img src="https://img.shields.io/badge/TELEGRAM-Contact-333333?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+</p>
 
-[Open the web app](https://samuelramirez52.github.io/M3U-Playlist-Maker/) · [Changelog](CHANGELOG.md)
+<p align="center">
+  <img src="https://img.shields.io/badge/version-2.3.4-6D597A?style=for-the-badge" alt="Version 2.3.4">
+  <img src="https://img.shields.io/badge/platform-Web-333333?style=for-the-badge" alt="Platform: Web">
+  <img src="https://img.shields.io/badge/processing-Local-8B6B9E?style=for-the-badge" alt="Local processing">
+</p>
+
+<p align="center">Browse your music. Organize your library. Create your playlists.</p>
+
+---
+
+## About
+
+Nocturne M3U Manager is a browser-based music library and playlist manager built around your local music collection. Browse tracks, inspect metadata and artwork, organize playlists, and export M3U files—all from your browser.
+
+Nocturne processes selected music locally. Your library is not automatically uploaded to a server.
 
 ## Features
 
-### Music library
-- Browse tracks, albums, artists and genres.
-- Read embedded tags and artwork with TagLib-Wasm 2.5.0.
-- Search and filter by metadata, format and metadata completeness.
-- Sort tracks by title, album, genre, release year, track number, path, or **Album Artist → Album → Year → Disc → Track number**.
-- Restore the last saved library snapshot; select the folder again to reconnect local file handles for operations that need the source files.
-- Cache metadata and artwork locally in IndexedDB, with an option to clear that cache.
+- **Music Library:** Browse tracks, albums, artists and genres.
+- **Metadata & Artwork:** Read embedded tags and covers with TagLib-Wasm 2.5.0.
+- **Advanced Sorting:** Organize tracks by metadata, including Album Artist → Album → Year → Disc → Track number.
+- **Playlist Manager:** Create, rename, import, export and organize M3U playlists.
+- **Pending Entries:** Preserve unmatched playlist entries, filter them and sort them using available metadata.
+- **Playlist History:** Reorder entries, restore original order and recover previous playlist versions.
+- **Library Tools:** Find possible duplicates, review statistics, compare playlists and repair pending entries.
+- **Metadata Editor:** Export edited copies without overwriting original audio files.
+- **Local Cache:** Reuse metadata and artwork from IndexedDB between scans.
+- **Themes & Layout:** B&W Stock, Violet, Crimson, Blue and Custom accents, optional AMOLED black, and responsive desktop, tablet and mobile layouts.
+- **Mini-player:** Integrated playback controls with a responsive layout.
 
-### Playlists
-- Create, rename, delete, import and export M3U playlists.
-- Preserve unmatched entries as pending instead of silently discarding them.
-- Filter playlist entries by All, Matched or Pending.
-- Sort a playlist by metadata, including Album Artist → Album → Year → Disc → Track number; pending entries participate using available playlist data and conservative path/filename fallbacks.
-- Reorder entries manually, invert the order, restore the original order and recover previous playlist versions through local history.
-- Check M3U paths for common compatibility issues before export.
+## Supported Audio Formats
 
-### Library tools
-- Find possible duplicates for manual review; files are not automatically deleted.
-- Review library statistics, playlist health and metadata completeness.
-- Repair pending playlist entries by matching them to library tracks.
-- Compare playlists, manage covers and optimize long filenames.
-- Edit metadata and artwork by exporting edited copies. Original audio files are not overwritten by the metadata editor.
-- Create local favorites and collections; export and restore a Nocturne JSON backup.
+TagLib-Wasm can read metadata from a broad range of audio formats, including FLAC, MP3, WAV, M4A/MP4, OGG and APE. Metadata availability and browser playback support vary by format, browser and device.
 
-### Appearance and playback
-- B&W Stock, Violet, Crimson, Blue and Custom accent themes.
-- Independent AMOLED black option and optional static custom background image.
-- Responsive desktop, tablet and mobile layouts with an integrated mini-player.
+## Getting Started
 
-## Getting started
+1. Open **[Nocturne M3U Manager](https://samuelramirez52.github.io/M3U-Playlist-Maker/)**.
+2. Select your local music folder.
+3. Wait for the library scan to finish.
+4. Browse your collection, then create or import playlists.
+5. Export your playlists as M3U files for your music player.
 
-1. Open the [Nocturne web app](https://samuelramirez52.github.io/M3U-Playlist-Maker/).
-2. Select your music folder when prompted.
-3. Wait for the library scan to finish. Later scans can reuse the local metadata/artwork cache when file size and modification time match.
-4. Create or import playlists, then export M3U files for use with your music player.
+The browser may ask you to select the folder again after reloading. This is expected: browsers restrict persistent access to local folders.
 
-The browser may ask you to select the folder again after a reload. This is expected: browsers restrict persistent access to local folders.
+## Privacy & Local Storage
 
-## Compatibility and limitations
-
-- Nocturne requires a modern browser with JavaScript modules, IndexedDB and local file selection support. Folder selection and optional physical file renaming depend on browser capabilities and permissions.
-- Metadata fields vary by file format and by the tags present in each file. TagLib-Wasm supports a broad range of audio formats; playback itself depends on the browser's codecs and is not guaranteed for every format.
-- Physical filename changes require File System Access API support and explicit folder write permission. Existing destination files are not overwritten.
+- Selected music is processed locally in your browser.
+- Music files, embedded artwork, playlists and diagnostic reports are not automatically uploaded.
+- Playlists, history, favorites, collections, preferences and metadata/artwork cache are stored locally when browser storage is available.
+- Diagnostic reports may contain file names and technical details; review them before sharing.
+- Clearing the metadata/artwork cache does not delete playlists or original audio files.
 - Metadata editing exports modified copies; it does not overwrite the originals.
-- Cache, playlists, history, favorites, collections, preferences and backups are stored locally in the browser unless the user exports a backup or playlist.
-- Clearing the metadata/artwork cache does not delete playlists or original audio files. Reset Playlists deletes playlists and their saved history only.
+
+## Compatibility & Limitations
+
+- Requires a modern browser with JavaScript modules and IndexedDB.
+- Folder selection and physical filename changes depend on browser support and explicit permissions.
+- Physical renaming is available only where the File System Access API is supported. Existing destination files are not overwritten.
+- Audio playback depends on the browser's codecs; reading metadata does not guarantee playback support for every format.
 
 ## Technology
 
 - HTML, CSS and JavaScript (ES modules)
 - [TagLib-Wasm](https://github.com/taglib/taglib)
-- IndexedDB for local metadata/artwork cache
-- Browser File APIs for local music selection and supported file operations
+- IndexedDB
+- Browser File APIs
+- M3U playlist format
 
-## Privacy
+---
 
-Nocturne processes selected music locally in the browser. It does not automatically upload music files, embedded artwork, playlists or diagnostic reports. Diagnostic reports can contain file names and technical details; review them before sharing.
+## Links
 
-## Project
+<p align="center">
+  <a href="https://samuelramirez52.github.io/M3U-Playlist-Maker/"><img src="https://img.shields.io/badge/OPEN%20WEB%20APP-Launch%20Nocturne-8B6B9E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Nocturne"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/CHANGELOG-All%20Releases-6D597A?style=for-the-badge" alt="All releases"></a>
+  <a href="https://t.me/SamuelRamirez52"><img src="https://img.shields.io/badge/TELEGRAM-Contact%20Samuel-333333?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram contact"></a>
+</p>
 
-- [Open web app](https://samuelramirez52.github.io/M3U-Playlist-Maker/)
-- [Changelog](CHANGELOG.md)
-- [Telegram contact](https://t.me/SamuelRamirez52)
+<p align="center">For questions, suggestions or feedback, feel free to reach out on Telegram.</p>
 
-☾ **Nocturne M3U Manager**
+<p align="center">
+  <strong>☾ NOCTURNE M3U MANAGER</strong><br>
+  <sub>Made with care for music lovers.</sub>
+</p>
