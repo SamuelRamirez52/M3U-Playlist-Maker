@@ -1,94 +1,88 @@
 <h1 align="center">☾ Nocturne M3U Manager</h1>
 
-<p align="center"><strong>A LOCAL MUSIC LIBRARY EXPERIENCE</strong></p>
+<p align="center"><strong>Your music library, arranged your way.</strong></p>
 
 <p align="center">
-  <a href="https://samuelramirez52.github.io/M3U-Playlist-Maker/"><img src="https://img.shields.io/badge/OPEN%20WEB%20APP-Nocturne-8B6B9E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Nocturne Web App"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/CHANGELOG-Version%20History-6D597A?style=for-the-badge" alt="Changelog"></a>
-  <a href="https://t.me/SamuelRamirez52"><img src="https://img.shields.io/badge/TELEGRAM-Contact-333333?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://samuelramirez52.github.io/M3U-Playlist-Maker/"><img src="https://img.shields.io/badge/OPEN%20WEB%20APP-Launch%20Nocturne-8B6B9E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Nocturne"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/CHANGELOG-What%27s%20New-6D597A?style=for-the-badge" alt="Changelog"></a>
+  <a href="https://t.me/SamuelRamirez52"><img src="https://img.shields.io/badge/TELEGRAM-Say%20Hello-333333?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/version-2.3.4-6D597A?style=for-the-badge" alt="Version 2.3.4">
-  <img src="https://img.shields.io/badge/platform-Web-333333?style=for-the-badge" alt="Platform: Web">
-  <img src="https://img.shields.io/badge/processing-Local-8B6B9E?style=for-the-badge" alt="Local processing">
+  <img src="https://img.shields.io/badge/platform-Web-333333?style=for-the-badge" alt="Web app">
+  <img src="https://img.shields.io/badge/your%20files-Stay%20local-8B6B9E?style=for-the-badge" alt="Local processing">
 </p>
 
-<p align="center">Browse your music. Organize your library. Create your playlists.</p>
+<p align="center">A quieter, more organized place for the music you already own.</p>
 
 ---
 
-## About
+## Welcome to Nocturne
 
-Nocturne M3U Manager is a browser-based music library and playlist manager built around your local music collection. Browse tracks, inspect metadata and artwork, organize playlists, and export M3U files—all from your browser.
+Nocturne is a music library and M3U playlist manager that runs in your browser. Point it to your music folder and it will bring your tracks, albums, artists, artwork and playlists together in one place.
 
-Nocturne processes selected music locally. Your library is not automatically uploaded to a server.
+You can sort your collection, tidy up playlists, look into missing metadata and export M3U files for your music player. Nocturne is made to work with your local collection: selecting a folder does not upload your music to a server.
 
-## Features
+## What you can do
 
-- **Music Library:** Browse tracks, albums, artists and genres.
-- **Metadata & Artwork:** Read embedded tags and covers with TagLib-Wasm 2.5.0.
-- **Advanced Sorting:** Organize tracks by metadata, including Album Artist → Album → Year → Disc → Track number.
-- **Playlist Manager:** Create, rename, import, export and organize M3U playlists.
-- **Pending Entries:** Preserve unmatched playlist entries, filter them and sort them using available metadata.
-- **Playlist History:** Reorder entries, restore original order and recover previous playlist versions.
-- **Library Tools:** Find possible duplicates, review statistics, compare playlists and repair pending entries.
-- **Metadata Editor:** Export edited copies without overwriting original audio files.
-- **Local Cache:** Reuse metadata and artwork from IndexedDB between scans.
-- **Themes & Layout:** B&W Stock, Violet, Crimson, Blue and Custom accents, optional AMOLED black, and responsive desktop, tablet and mobile layouts.
-- **Mini-player:** Integrated playback controls with a responsive layout.
+- **Explore your library.** Browse songs, albums, artists and genres, search your collection and check the information stored in your audio files.
+- **Make sense of your playlists.** Import and export M3U files, rearrange tracks, sort by artist and album, and keep entries that Nocturne cannot currently match.
+- **Bring missing tracks back into view.** Review pending entries, filter them separately and use the available filename or metadata information to help sort and repair them.
+- **Keep track of changes.** Use playlist history to review earlier arrangements and restore a previous version when needed.
+- **Look after your collection.** Check for possible duplicates, review library statistics, compare playlists and inspect metadata that may need attention.
+- **Edit metadata carefully.** Change tags and artwork, then export edited copies. Your original audio files are left untouched.
+- **Pick the look you like.** Choose B&W Stock, Violet, Crimson, Blue or a custom accent, with an optional AMOLED black setting.
+- **Listen while you browse.** The built-in mini-player keeps playback controls close at hand, with a layout that adapts to desktop and mobile screens.
 
-## Supported Audio Formats
+## Sorting your music
 
-TagLib-Wasm can read metadata from a broad range of audio formats, including FLAC, MP3, WAV, M4A/MP4, OGG and APE. Metadata availability and browser playback support vary by format, browser and device.
+The library and playlist tools can organize tracks using the information embedded in your files. The detailed artist-based order uses Album Artist when available, then Album, Year, Disc and Track number. When information is missing, Nocturne uses the available details rather than dropping the entry.
 
-## Getting Started
+## Formats and metadata
+
+Nocturne uses TagLib-Wasm 2.5.0 to read tags and embedded artwork from supported audio files. This includes common formats such as FLAC, MP3, WAV, M4A/MP4, OGG and APE. The tags a file contains can vary, and browser playback support is separate from metadata support: a format may be readable even if your browser cannot play it.
+
+## Getting started
 
 1. Open **[Nocturne M3U Manager](https://samuelramirez52.github.io/M3U-Playlist-Maker/)**.
-2. Select your local music folder.
-3. Wait for the library scan to finish.
-4. Browse your collection, then create or import playlists.
-5. Export your playlists as M3U files for your music player.
+2. Choose the folder that contains your music.
+3. Let the scan finish; your library will appear in the app.
+4. Open an existing M3U playlist or create a new one.
+5. When you're ready, export the playlist and use it with your music player.
 
-The browser may ask you to select the folder again after reloading. This is expected: browsers restrict persistent access to local folders.
+Depending on your browser, you may need to choose the folder again after reopening the page. Browsers limit how websites can keep access to folders on your device, so this is normal.
 
-## Privacy & Local Storage
+## Your files and privacy
 
-- Selected music is processed locally in your browser.
-- Music files, embedded artwork, playlists and diagnostic reports are not automatically uploaded.
-- Playlists, history, favorites, collections, preferences and metadata/artwork cache are stored locally when browser storage is available.
-- Diagnostic reports may contain file names and technical details; review them before sharing.
-- Clearing the metadata/artwork cache does not delete playlists or original audio files.
-- Metadata editing exports modified copies; it does not overwrite the originals.
+Nocturne works with the files and folders you select in your browser. It does not automatically send your music, artwork or playlists to a remote server.
 
-## Compatibility & Limitations
+Some app information—such as playlists, history, favorites, collections, preferences and the metadata/artwork cache—is kept in your browser's local storage. Clearing browser site data may remove that information. The cache can also be cleared separately without deleting your playlists or original audio files.
 
-- Requires a modern browser with JavaScript modules and IndexedDB.
-- Folder selection and physical filename changes depend on browser support and explicit permissions.
-- Physical renaming is available only where the File System Access API is supported. Existing destination files are not overwritten.
-- Audio playback depends on the browser's codecs; reading metadata does not guarantee playback support for every format.
+A couple of things worth knowing:
 
-## Technology
+- Metadata edits are exported as new copies; original audio files are not overwritten.
+- Removing a track from the Nocturne library does not delete the file from your device.
+- Physical filename changes require browser support and your permission to access the selected folder.
+- Diagnostic reports can include filenames and technical details. Have a look through a report before sharing it.
 
-- HTML, CSS and JavaScript (ES modules)
-- [TagLib-Wasm](https://github.com/taglib/taglib)
-- IndexedDB
-- Browser File APIs
-- M3U playlist format
+## Browser notes
+
+Nocturne needs a modern browser with JavaScript modules and IndexedDB. Some folder features depend on browser-specific APIs and may not be available everywhere, especially on mobile. Playback also depends on the codecs supported by your browser and device.
+
+## Built with
+
+Nocturne brings together HTML, CSS and JavaScript modules, TagLib-Wasm 2.5.0, IndexedDB and the browser's File APIs. Playlists use the familiar M3U format.
 
 ---
 
-## Links
-
 <p align="center">
-  <a href="https://samuelramirez52.github.io/M3U-Playlist-Maker/"><img src="https://img.shields.io/badge/OPEN%20WEB%20APP-Launch%20Nocturne-8B6B9E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Nocturne"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/CHANGELOG-All%20Releases-6D597A?style=for-the-badge" alt="All releases"></a>
-  <a href="https://t.me/SamuelRamirez52"><img src="https://img.shields.io/badge/TELEGRAM-Contact%20Samuel-333333?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram contact"></a>
+  <a href="https://samuelramirez52.github.io/M3U-Playlist-Maker/"><img src="https://img.shields.io/badge/OPEN%20NOCTURNE-Visit%20the%20web%20app-8B6B9E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Nocturne"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/READ%20THE%20CHANGELOG-Release%20history-6D597A?style=for-the-badge" alt="Read the changelog"></a>
+  <a href="https://t.me/SamuelRamirez52"><img src="https://img.shields.io/badge/TELEGRAM-Get%20in%20touch-333333?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 </p>
 
-<p align="center">For questions, suggestions or feedback, feel free to reach out on Telegram.</p>
-
 <p align="center">
-  <strong>☾ NOCTURNE M3U MANAGER</strong><br>
-  <sub>Made with care for music lovers.</sub>
+  <strong>☾ Nocturne M3U Manager</strong><br>
+  <sub>Made for the joy of keeping your music close.</sub>
 </p>
