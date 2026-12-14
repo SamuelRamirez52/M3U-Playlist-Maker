@@ -1,6 +1,41 @@
-# Nocturne M3U Manager — Changelog
+<h1 align="center">☾ Nocturne M3U Manager</h1>
 
-All release notes are maintained in this single file. Entries are chronological; older experimental builds retain their original TEST labels for historical accuracy.
+<p align="center"><strong>CHANGELOG · Release notes and project history</strong></p>
+
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/README-About%20Nocturne-8B6B9E?style=for-the-badge" alt="Readme"></a>
+  <a href="https://samuelramirez52.github.io/M3U-Playlist-Maker/"><img src="https://img.shields.io/badge/WEB%20APP-Open%20Nocturne-6D597A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web app"></a>
+  <a href="https://t.me/SamuelRamirez52"><img src="https://img.shields.io/badge/TELEGRAM-Contact-333333?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/current%20release-2.3.4-6D597A?style=for-the-badge" alt="Current release 2.3.4">
+  <img src="https://img.shields.io/badge/status-Validated-8B6B9E?style=for-the-badge" alt="Validated">
+</p>
+
+Nocturne keeps evolving with its library, playlist tools and everyday workflow. This page records what changed from one version to the next, including fixes, new features and the occasional experiment.
+
+The newest release is at the top. Older test builds are kept for reference, and all release notes live in this one file.
+
+---
+
+## Latest release · 2.3.4
+
+The current release focuses on dependable playlist matching and sorting, along with a refreshed set of project documentation.
+
+**What's changed**
+- More reliable title matching when a playlist entry cannot be matched directly by its path or filename.
+- Pending entries take their own disc number into account when sorting.
+- Version 2.3.4 is shown consistently in the app and diagnostics.
+- Updated GitHub README and consolidated release notes.
+
+**Validation**
+
+Tested with a 509-track library. All 509 audio files and covers were detected, the cache was rebuilt without write errors, and the sorting, title matching, pending-entry and persistence checks passed. The final diagnostics report contained no errors or warnings.
+
+---
+
+## Release history
 
 # Nocturne M3U Manager 2.2.9 — Single-pass metadata TEST
 
@@ -280,16 +315,23 @@ Version 1.8.0
 - No playlist storage schema changes; unmatched entries and source paths are preserved.
 
 ## 2.3.4 — GitHub Release
-- Fixed M3U metadata-title normalization so accents, file extensions and whitespace are normalized correctly during fallback matching.
-- Pending playlist entries now also use their own available disc-number metadata during Artist → Album → Year → Disc → Track sorting.
-- Updated README for the current 2.3.x application and documented features, privacy, storage and compatibility limitations.
-- Updated app title, footer and diagnostics version to 2.3.4.
+
+This release brings the current 2.3.x work together for the public repository.
+
+- M3U title matching now handles accents, file extensions and extra whitespace more consistently when it needs to fall back from a path or filename match.
+- Pending playlist entries can use their own disc-number information in the Artist → Album → Year → Disc → Track sort.
+- The app title, footer and diagnostics now consistently show version 2.3.4.
+- The README and this changelog have been refreshed for the GitHub release.
+
+**Validation**
+
+The 2.3.4 build was tested with the 509-track music library. The scan found all 509 audio files and covers, cache rebuilding completed without write errors, and the playlist sorting, title matching, pending-entry handling and persistence checks were completed successfully. The diagnostics report showed no errors or warnings.
 
 ---
 
-# Consolidated detailed release notes
+# Earlier releases
 
-The following notes were previously stored in separate version-specific text files. They are consolidated here so the repository needs only one changelog file.
+The notes below keep the history of Nocturne's earlier builds in one place. Some of these versions were test builds, so their original TEST labels are kept where they help explain the development history.
 
 
 ## 1.6.5
@@ -766,3 +808,11 @@ Playlist Pending Sort & Version Display
 
 Validation: JavaScript syntax and ZIP integrity checked. Real-device behavior still requires user testing.
 
+---
+
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/BACK%20TO%20README-Nocturne-8B6B9E?style=for-the-badge" alt="Back to README"></a>
+  <a href="https://samuelramirez52.github.io/M3U-Playlist-Maker/"><img src="https://img.shields.io/badge/OPEN%20WEB%20APP-Launch-6D597A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open web app"></a>
+</p>
+
+<p align="center"><sub>☾ Nocturne M3U Manager · One changelog, all releases.</sub></p>
