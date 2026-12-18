@@ -1,0 +1,23 @@
+THIRD-PARTY NOTICES
+===================
+
+Nocturne M3U Manager's original code is licensed under the MIT License;
+see the top-level LICENSE file (Copyright (c) 2026 Samuel Ramirez).
+That license does not replace or relicense any third-party component.
+
+This distribution includes third-party software with separate license terms:
+
+- TagLib-Wasm 2.5.0 JavaScript/TypeScript wrapper: MIT; see taglib/LICENSE
+  and taglib/NOTICE. The upstream copyright and permission notice are retained.
+- TagLib code compiled into taglib/taglib-web.wasm: LGPL-2.1-or-later as
+  identified by the upstream TagLib-Wasm 2.5.0 notice. The LGPL-2.1 license
+  text is included at legal/COPYING.LGPL.
+
+The exact upstream source revision, pinned TagLib submodule, build prerequisites,
+and instructions for rebuilding and replacing the separate WebAssembly module
+are documented in legal/TAGLIB-LGPL-SOURCE-AND-RELINKING.md.
+
+Upstream project and licensing information:
+https://github.com/CharlesWiltgen/TagLib-Wasm/tree/v2.5.0
+https://github.com/taglib/taglib
+https://taglib.org/
